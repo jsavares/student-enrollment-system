@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information and Enrollment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student Information and Enrollment System</h1>
+
+    <form id="enrollmentForm">
+        <!-- Student Information -->
+        <h2>Student Information</h2>
+
+        <label for="studentId">Student ID</label>
+        <input type="text" id="studentId">
+
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName">
+
+        <label for="course">Course</label>
+        <input type="text" id="course">
+
+        <label for="yearLevel">Year Level</label>
+        <select id="yearLevel">
+            <option value="">Select Year Level</option>
+            <option value="First Year">First Year</option>
+            <option value="Second Year">Second Year</option>
+            <option value="Third Year">Third Year</option>
+            <option value="Fourth Year">Fourth Year</option>
+        </select>
+
+        <!-- Enrollment Information -->
+        <h2>Enrollment Information</h2>
+
+        <label for="subjectName">Subject Name</label>
+        <input type="text" id="subjectName">
+
+        <label for="enrollmentStatus">Enrollment Status</label>
+        <select id="enrollmentStatus">
+            <option value="">Select Status</option>
+            <option value="Enrolled">Enrolled</option>
+            <option value="Pending">Pending</option>
+        </select>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <!-- This table is hidden until the form is submitted -->
+    <table id="resultTable" hidden>
+        <tr>
+            <th colspan="2">STUDENT INFORMATION</th>
+        </tr>
+        <tr>
+            <td>Student ID</td>
+            <td id="showStudentId"></td>
+        </tr>
+        <tr>
+            <td>Full Name</td>
+            <td id="showFullName"></td>
+        </tr>
+        <tr>
+            <td>Course</td>
+            <td id="showCourse"></td>
+        </tr>
+        <tr>
+            <td>Year Level</td>
+            <td id="showYearLevel"></td>
+        </tr>
+        <tr>
+            <th colspan="2">ENROLLMENT INFORMATION</th>
+        </tr>
+        <tr>
+            <td>Subject Name</td>
+            <td id="showSubjectName"></td>
+        </tr>
+        <tr>
+            <td>Enrollment Status</td>
+            <td id="showEnrollmentStatus"></td>
+        </tr>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
